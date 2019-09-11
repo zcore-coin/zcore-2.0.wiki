@@ -3,7 +3,7 @@
 https://github.com/zcore-coin/zcore-2.0/wiki/%5BLinux%5D-How-to-upgrade-from-1.6-to-2.0
 
 
-## Cold wallet (GUI wallet)
+## Cold wallet (GUI wallet 2.0)
 
 ### 1. Generate an address in Receive tab.
 
@@ -46,7 +46,7 @@ masternodeprivkey=(genkey above)
 
 ***
 
-## Cold wallet (GUI wallet)
+## Cold wallet (GUI wallet 2.0)
 
 ### 4. Go to **Tools > Open masternode configuration file.**
 

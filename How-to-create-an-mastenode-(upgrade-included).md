@@ -50,7 +50,7 @@ masternodeprivkey=(genkey above)
 
 ### 8. Go to **Tools > Open masternode configuration file.**
 
-### 9. Add these line in the end:
+### 9. Add this line in the end:
 
 ```
 alias linux_ipv4:17293 genkey txid txindex

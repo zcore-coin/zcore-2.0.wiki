@@ -1,4 +1,5 @@
 
+### Chain specification
 |Specifications		   		| 					  |						|					  |
 |:-------------------- 		| :------------------ | :------------------ | :------------------ |
 |Name  		                | `ZCore`             |Blocks per Day   	| `1440`              |
@@ -9,6 +10,7 @@
 |Masternode Collateral      | `5,000 ZCR`         |Datadir			    | `.zcr`			  |
 
 ***
+### Block reward distribution
 
 Block Reward | Block Span                   | Miner/Staker %          | Masternodes %   | Dev Fund %      | 
 -------------|------------------------------|------------------|-----------------|-----------------|
@@ -17,4 +19,15 @@ Block Reward | Block Span                   | Miner/Staker %          | Masterno
 1.97 (Halving 30.30%)    |394200                        |  0.1     (5.0%)  | 1.77  (89.8%)    |  0.17 (8.6%)   | 
 
 * **NOTE**: Halving may change in future
+
 ***
+
+### ZCore data directory
+
+O.S.        | ZCore Path
+------------|---------------
+Windows XP  | C:\Documents and Settings\USER\Application Data\ZCRR
+Windows 7+  | C:\Users\USER\AppData\Roaming\ZCR
+MacOS       | ~/Library/Application Support/ZCR/
+Linux (root)| /root/.zcr 
+Linux (user)| /home/USER/.zcr   

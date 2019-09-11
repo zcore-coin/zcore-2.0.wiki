@@ -15,18 +15,18 @@ https://github.com/zcore-coin/zcore-2.0/wiki/%5BLinux%5D-How-to-upgrade-from-1.6
 
 ## Hot Wallet (Linux)
 
-### 1. Start the wallet running in terminal:
+### 4. Start the wallet running in terminal:
 `zcored -daemon`
 
-### 2. Generate an genkey:
+### 5. Generate an genkey:
 `zcore-cli masternode genkey`
 
 * copy the output
 
-### 3. Stop the wallet:
+### 6. Stop the wallet:
 `zcore-cli wallet`
 
-### 4. Open wallet configuration file:
+### 7. Open wallet configuration file:
 `nano ~/.zcr/zcore.conf`
 
 - Add these lines:
@@ -48,9 +48,9 @@ masternodeprivkey=(genkey above)
 
 ## Cold wallet (GUI wallet 2.0)
 
-### 4. Go to **Tools > Open masternode configuration file.**
+### 8. Go to **Tools > Open masternode configuration file.**
 
-### 5. Add these line in the end:
+### 9. Add these line in the end:
 
 ```
 alias linux_ipv4:17293 genkey txid txindex
@@ -63,13 +63,13 @@ mn1 127.0.0.2:17293 93HaYBVUCYjEMeeH1Y4sBGLALQZE1Yc1K64xiqgX37tGBDQL8Xg 2bcd3c84
 ```
 - Save and close the file.
 
-### 6. Restart your cold wallet.
+### 10. Restart your cold wallet.
 
-### 7. Go to Masternodes Tab
+### 11. Go to Masternodes Tab
 
-### 8. Select **alias** and start the masternode (start alias).
+### 12. Select **alias** and start the masternode (start alias).
 
-### 9. Await few hours to the masternode start.
+### 13. Await few hours to the masternode start.
 Status description:
 - ACTIVE:  masternode is active and running, but is not receiving rewards yet.
 - ENABLED: masternode is enabled and will receive rewards.

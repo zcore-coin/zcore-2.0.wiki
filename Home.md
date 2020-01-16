@@ -16,7 +16,7 @@ Block Reward | Block Span                   | Miner/Staker %          | Masterno
 -------------|------------------------------|------------------|-----------------|-----------------|
 10.0         |1 - 200                       |  1       (100%)  | 0     (0%)      |  0 (0%)         | 
 6.5          |200 - 394199                  |  1       (15.4%) | 5     (76.9%)   |  0.5 (7.7%)     | 
-1.97 (Halving 30.30%)    |394200                        |  0.1     (5.0%)  | 1.77  (89.8%)    |  0.17 (8.6%)   | 
+1.97 (Halving 30.30%)    |394200                        |  0.1     (5.07%)  | 1.70  (86.29%)    |  0.17 (8.62%)   | 
 
 * **NOTE**: Halving may change in future
 
@@ -26,7 +26,7 @@ Block Reward | Block Span                   | Miner/Staker %          | Masterno
 
 O.S.        | ZCore Path
 ------------|---------------
-Windows XP  | C:\Documents and Settings\USER\Application Data\ZCRR
+Windows XP  | C:\Documents and Settings\USER\Application Data\ZCR
 Windows 7+  | C:\Users\USER\AppData\Roaming\ZCR
 MacOS       | ~/Library/Application Support/ZCR/
 Linux (root)| /root/.zcr 

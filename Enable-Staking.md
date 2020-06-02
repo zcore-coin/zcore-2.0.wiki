@@ -1,10 +1,11 @@
 01. Open zcore.conf file
 02. Insert
-```staking=1
+```
+staking=1
 ```
 03. Save file and restart wallet
 
-### ZCore data directory
+### ZCore Data Directory
 
 O.S.        | ZCore Path
 ------------|---------------

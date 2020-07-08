@@ -13,7 +13,7 @@ _If you have passwd on your wallet please follow to step 4_
 
 5. Follow the status on your wallet
 
-> not active
+> Not active
 
 ![](https://i.ibb.co/YPBCdm4/stakenotactive.png)
 

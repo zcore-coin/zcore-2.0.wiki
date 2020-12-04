@@ -6,7 +6,7 @@
 |Ticker 				    | `ZCR`               |Block Time  			| `1 MINUTE`          |
 |Algorithm					| `Quark`             |Stake Min Age		| `2 HOURS`           |
 |Type 						| `PoS/MN`            |Halving Block  		| `394200`            |
-|Total Suply 			    | `18,000,000 ZCR`    |Port 			    | `17293`    		  |
+|Max Suply 			    | `18,000,000 ZCR`    |Port 			    | `17293`    		  |
 |Masternode Collateral      | `5,000 ZCR`         |Datadir			    | `.zcr`			  |
 
 ***
